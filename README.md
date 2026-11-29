@@ -1,6 +1,6 @@
 # Hi, I'm Juan Llamazares 👋
 
-Aerospace engineer turned builder, based in Madrid. I went to Shanghai to build a startup, founded a 500+ member entrepreneurship community, and now I'm a **Founding Forward Deployed Engineer at [Seaya Catalyst](https://seayacatalyst.com/)**, the applied-AI arm of the Seaya VC fund, where I ship AI into portfolio companies, from first diagnosis to production.
+Aerospace engineer turned builder, based in Madrid. I went to Shanghai to build a startup, founded a 500+ member entrepreneurship community, and now I'm a **Founding Forward Deployed Engineer at [Seaya Catalyst](https://seayacatalyst.com/)**, where we're leading the next phase of how companies transform in the agentic era. I work hand in hand with companies to design and deploy AI solutions end to end.
 
 I build the way I think startups should be built: small humans, many agents. Most of my projects run on **Claude Code** with specs as the source of truth, agents that implement and review each other, and humans who approve what ships. Away from work I'm into personal finance and markets, so I end up building tools for them.
 
