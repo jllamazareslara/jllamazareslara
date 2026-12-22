@@ -6,6 +6,16 @@ I build the way I think startups should be built: small humans, many agents. Mos
 
 ---
 
+## 🧩 How I approach automating a company
+
+**[An operational ontology for small companies](https://github.com/jllamazareslara/small-business-ontology)**: connect the systems a company already has, describe the business once on top of them, and let agents propose while people decide. Every decision feeds a memory that improves the next one.
+
+[![Demo: two everyday decisions travelling through the ontology](https://raw.githubusercontent.com/jllamazareslara/small-business-ontology/main/docs/demo.gif)](https://jllamazareslara.github.io/small-business-ontology/demo/)
+
+**[▶ Open the interactive demo](https://jllamazareslara.github.io/small-business-ontology/demo/)** · A concept with an invented company and simulated agents.
+
+---
+
 ## 🚧 Building now
 
 ### 💸 [Walled](https://walledapp.com): the social finance platform 🔒
@@ -33,6 +43,7 @@ Turns a photo library into **print-ready physical albums**: it detects trips, ye
 ### 🤖 AI & Agents
 | Project | Description | Stack |
 |---|---|---|
+| [Operational ontology](https://github.com/jllamazareslara/small-business-ontology) | Concept and interactive demo: objects, actions, rules and memory on top of a company's existing systems, with two planning examples you can play with. | JavaScript, SVG |
 | [Vivory](https://vivory.es) 🔒 | Photo library → print-ready albums. Event detection, photo ranking with diversity, a 28-template spread engine, hand-written print PDF and a preflight that catches what the printer would reject. Built by engineer + reviewer agents working from GitHub issues. | Swift, Linux, Claude Code |
 
 ### 💰 Fintech
