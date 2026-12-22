@@ -6,17 +6,18 @@ I build the way I think startups should be built: small humans, many agents. Mos
 
 ---
 
-## 🧩 How I approach automating a company
-
-**[An operational ontology for small companies](https://github.com/jllamazareslara/small-business-ontology)**: connect the systems a company already has, describe the business once on top of them, and let agents propose while people decide. Every decision feeds a memory that improves the next one.
-
-[![Demo: two everyday decisions travelling through the ontology](https://raw.githubusercontent.com/jllamazareslara/small-business-ontology/main/docs/demo.gif)](https://jllamazareslara.github.io/small-business-ontology/demo/)
-
-**[▶ Open the interactive demo](https://jllamazareslara.github.io/small-business-ontology/demo/)** · A concept with an invented company and simulated agents.
-
----
-
 ## 🚧 Building now
+
+### 🧩 [Small business automation](https://github.com/jllamazareslara/small-business-ontology): AI agents on top of the tools a business already uses
+**A project to automate the everyday decisions of small businesses without replacing their systems.**
+
+It connects the ERP, spreadsheets and email through an ontology: one shared model of products, orders, stock and suppliers, with clear rules and a memory. Agents prepare the work, such as checking if a promotion can be covered or reacting to a late supplier. The owner or the team approves it, and each decision improves the next one.
+
+[![Demo: two everyday decisions of a small business, prepared by agents and approved by people](https://raw.githubusercontent.com/jllamazareslara/small-business-ontology/main/docs/demo.gif)](https://jllamazareslara.github.io/small-business-ontology/demo/)
+
+**[▶ Open the interactive demo](https://jllamazareslara.github.io/small-business-ontology/demo/)** (invented company, simulated agents)
+
+`Ontology` · `AI agents` · `Human approval`
 
 ### 💸 [Walled](https://walledapp.com): the social finance platform 🔒
 **I'm building Walled to become the place where Spain manages, plans and grows its money.**
@@ -43,7 +44,7 @@ Turns a photo library into **print-ready physical albums**: it detects trips, ye
 ### 🤖 AI & Agents
 | Project | Description | Stack |
 |---|---|---|
-| [Operational ontology](https://github.com/jllamazareslara/small-business-ontology) | Concept and interactive demo: objects, actions, rules and memory on top of a company's existing systems, with two planning examples you can play with. | JavaScript, SVG |
+| [Small business automation](https://github.com/jllamazareslara/small-business-ontology) | Agents that prepare everyday decisions on top of the tools a business already uses, and people who approve them. Interactive demo with a promotion and a late supplier. | JavaScript, SVG |
 | [Vivory](https://vivory.es) 🔒 | Photo library → print-ready albums. Event detection, photo ranking with diversity, a 28-template spread engine, hand-written print PDF and a preflight that catches what the printer would reject. Built by engineer + reviewer agents working from GitHub issues. | Swift, Linux, Claude Code |
 
 ### 💰 Fintech
