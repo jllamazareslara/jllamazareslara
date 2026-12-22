@@ -21,8 +21,8 @@ Born in a YC-style incubator in Shanghai (Xiji), shaped by 30+ discovery convers
 
 `Next.js` · `TypeScript` · `Supabase` · `Open banking`
 
-### 📸 Photo Book Agent: from photo library to printed album 🔒
-Turns a photo library into **print-ready physical albums**: it detects trips, years and events, picks the best photos, lays out spreads with real design rules and exports the exact file each print shop expects. Swift on Linux with no Mac anywhere in the loop, the print PDF written by hand, preflight against Prodigi, Saal and Blurb profiles, and **184 tests green**. Developed by an autonomous loop: an engineer agent picks a ready issue, a reviewer agent challenges it, and a PR lands for me to approve.
+### 📸 [Vivory](https://vivory.es): from photo library to printed album 🔒
+Turns a photo library into **print-ready physical albums**: it detects trips, years and events, picks the best photos, lays out spreads with real design rules and exports the exact file each print shop expects. Swift on Linux with no Mac anywhere in the loop, the print PDF written by hand, preflight against Prodigi, Saal and Blurb profiles, and **184 tests green**. **You can already try it in the browser at [vivory.es](https://vivory.es).** Developed by an autonomous loop: an engineer agent picks a ready issue, a reviewer agent challenges it, and a PR lands for me to approve.
 
 `Swift` · `WSL2` · `xtool` · `Claude Code agents`
 
@@ -33,7 +33,7 @@ Turns a photo library into **print-ready physical albums**: it detects trips, ye
 ### 🤖 AI & Agents
 | Project | Description | Stack |
 |---|---|---|
-| Photo Book Agent 🔒 | Photo library → print-ready albums. Event detection, photo ranking with diversity, a 28-template spread engine, hand-written print PDF and a preflight that catches what the printer would reject. Built by engineer + reviewer agents working from GitHub issues. | Swift, Linux, Claude Code |
+| [Vivory](https://vivory.es) 🔒 | Photo library → print-ready albums. Event detection, photo ranking with diversity, a 28-template spread engine, hand-written print PDF and a preflight that catches what the printer would reject. Built by engineer + reviewer agents working from GitHub issues. | Swift, Linux, Claude Code |
 
 ### 💰 Fintech
 | Project | Description | Stack |
